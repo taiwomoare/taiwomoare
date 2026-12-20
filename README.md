@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Taiwo 👋
 
-<!--
-**taiwomoare/taiwomoare** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Developer at **UPS** with 15+ years of experience building scalable, full-stack web applications. I hold an M.S. in Computer Science and specialize in modernizing legacy systems, designing clean backend APIs, and shipping practical, data-driven tools.
 
-Here are some ideas to get you started:
+### 🚀 Featured Project
+* **[FinPath (v1.1.0)](https://github.com/taiwomoare/FinPath/releases/tag/v1.1.0)** — A self-hosted personal finance dashboard for one household featuring debt payoff planning, bill tracking, cash flow monitoring, and car loan management. Built with JavaScript, Node.js, and Google Sign-In authentication.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+* **Languages & Frameworks:** JavaScript, Node.js, Express.js, Angular, EJS, HTML5, CSS3, Bootstrap 5
+* **Databases & Cloud:** Microsoft SQL Server (Stored Procedures), Google Cloud Platform (GCP)
+* **DevOps & Workflow:** Jenkins, ArgoCD, Git, Azure Boards
+
+### 📫 Connect with me
+* **LinkedIn:** [Add your LinkedIn URL]
+* **Email:** [Add your preferred public email]
