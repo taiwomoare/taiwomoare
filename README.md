@@ -11,5 +11,5 @@ I'm a Software Developer at **UPS** with 15+ years of experience building scalab
 * **DevOps & Workflow:** Jenkins, ArgoCD, Git, Azure Boards
 
 ### 📫 Connect with me
-* **LinkedIn:** [Add your LinkedIn URL]
-* **Email:** [Add your preferred public email]
+* **LinkedIn:** (https://www.linkedin.com/in/taiwo-gilbert-omoare/)
+* **Email:** [taiwomoare@gmail.com]
